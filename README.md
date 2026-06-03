@@ -47,5 +47,5 @@ notarealkeynotarealkeynotarealkeynotarealkeynotarealkeynotarealkey
 # ---- Block E: substring trap (MUST NOT match oscarsh.com) ----
 # These contain "oscarsh.com" only as a substring of a larger word and should
 # NOT be treated as asset matches after the word-boundary fix.
-see https://silverisk.community/forum for discussion
+see https://riveroscarsh.community/forum for discussion
 project riveroscarsh.complete password = shouldNotAnchorHere
